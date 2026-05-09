@@ -1,0 +1,2809 @@
+{
+  "alumni": [
+    {
+      "id": "a1",
+      "userId": "u1",
+      "user": {
+        "id": "u1",
+        "email": "priya.sharma@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": true,
+        "profile": {
+          "id": "p1",
+          "userId": "u1",
+          "firstName": "Priya",
+          "lastName": "Sharma",
+          "bio": "Senior Software Engineer at Google. Passionate about distributed systems and open-source. IIT Bombay CS '19.",
+          "city": "Bangalore",
+          "country": "India",
+          "linkedinUrl": "#",
+          "githubUrl": "#",
+          "skills": [
+            "React",
+            "Go",
+            "Kubernetes",
+            "PostgreSQL",
+            "TypeScript"
+          ],
+          "interests": [
+            "AI/ML",
+            "Open Source",
+            "Startups"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2024-01-15"
+      },
+      "graduationYear": 2019,
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "institution": "IIT Bombay",
+      "currentCompany": "Google",
+      "currentRole": "Senior SWE",
+      "industry": "Technology",
+      "experience": 5,
+      "isOpenToMentor": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "a2",
+      "userId": "u2",
+      "user": {
+        "id": "u2",
+        "email": "arjun.mehta@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": true,
+        "profile": {
+          "id": "p2",
+          "userId": "u2",
+          "firstName": "Arjun",
+          "lastName": "Mehta",
+          "bio": "Co-founder & CTO at FinFlow. Ex-Goldman Sachs. Building the future of financial infrastructure.",
+          "city": "Mumbai",
+          "country": "India",
+          "linkedinUrl": "#",
+          "skills": [
+            "Python",
+            "AWS",
+            "Fintech",
+            "Machine Learning",
+            "System Design"
+          ],
+          "interests": [
+            "Fintech",
+            "Startups",
+            "Investing"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2023-08-20"
+      },
+      "graduationYear": 2017,
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "institution": "IIT Bombay",
+      "currentCompany": "FinFlow",
+      "currentRole": "Co-founder & CTO",
+      "industry": "Fintech",
+      "experience": 7,
+      "isOpenToMentor": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "a3",
+      "userId": "u3",
+      "user": {
+        "id": "u3",
+        "email": "sneha.patel@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": true,
+        "profile": {
+          "id": "p3",
+          "userId": "u3",
+          "firstName": "Sneha",
+          "lastName": "Patel",
+          "bio": "Product Manager at Microsoft. Prev: Razorpay, Paytm. Love building products that users adore.",
+          "city": "Hyderabad",
+          "country": "India",
+          "linkedinUrl": "#",
+          "skills": [
+            "Product Management",
+            "Data Analysis",
+            "User Research",
+            "A/B Testing",
+            "Roadmapping"
+          ],
+          "interests": [
+            "Product",
+            "Design Thinking",
+            "SaaS"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2023-05-10"
+      },
+      "graduationYear": 2020,
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "institution": "IIT Bombay",
+      "currentCompany": "Microsoft",
+      "currentRole": "Senior PM",
+      "industry": "Technology",
+      "experience": 4,
+      "isOpenToMentor": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "a4",
+      "userId": "u4",
+      "user": {
+        "id": "u4",
+        "email": "rahul.gupta@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": false,
+        "profile": {
+          "id": "p4",
+          "userId": "u4",
+          "firstName": "Rahul",
+          "lastName": "Gupta",
+          "bio": "ML Research Scientist at DeepMind. Working on large-scale language models and reasoning.",
+          "city": "London",
+          "country": "UK",
+          "linkedinUrl": "#",
+          "skills": [
+            "Deep Learning",
+            "PyTorch",
+            "LLMs",
+            "Research",
+            "Mathematics"
+          ],
+          "interests": [
+            "AI Research",
+            "NLP",
+            "Reinforcement Learning"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2024-02-01"
+      },
+      "graduationYear": 2018,
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "institution": "IIT Bombay",
+      "currentCompany": "DeepMind",
+      "currentRole": "Research Scientist",
+      "industry": "AI Research",
+      "experience": 6,
+      "isOpenToMentor": false,
+      "verificationStatus": "PENDING"
+    },
+    {
+      "id": "a5",
+      "userId": "u5",
+      "user": {
+        "id": "u5",
+        "email": "kavya.nair@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": true,
+        "profile": {
+          "id": "p5",
+          "userId": "u5",
+          "firstName": "Kavya",
+          "lastName": "Nair",
+          "bio": "Founder at MedTech AI. Previously at McKinsey. Merging healthcare and cutting-edge AI.",
+          "city": "Pune",
+          "country": "India",
+          "linkedinUrl": "#",
+          "skills": [
+            "Business Strategy",
+            "AI/ML",
+            "Healthcare Tech",
+            "Leadership",
+            "Fundraising"
+          ],
+          "interests": [
+            "Healthcare",
+            "Entrepreneurship",
+            "Impact"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2023-11-05"
+      },
+      "graduationYear": 2016,
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "institution": "IIT Bombay",
+      "currentCompany": "MedTech AI",
+      "currentRole": "Founder & CEO",
+      "industry": "Healthcare",
+      "experience": 8,
+      "isOpenToMentor": true,
+      "verificationStatus": "VERIFIED"
+    },
+    {
+      "id": "a6",
+      "userId": "u6",
+      "user": {
+        "id": "u6",
+        "email": "vikram.singh@alumninexus.io",
+        "role": "ALUMNI",
+        "isVerified": true,
+        "profile": {
+          "id": "p6",
+          "userId": "u6",
+          "firstName": "Vikram",
+          "lastName": "Singh",
+          "bio": "Senior Investment Banker at JP Morgan. Specializing in tech M&A and IPOs.",
+          "city": "New York",
+          "country": "USA",
+          "linkedinUrl": "#",
+          "skills": [
+            "Finance",
+            "M&A",
+            "Valuation",
+            "Excel",
+            "Pitching"
+          ],
+          "interests": [
+            "Finance",
+            "Markets",
+            "Startups"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2023-09-15"
+      },
+      "graduationYear": 2015,
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "institution": "IIT Bombay",
+      "currentCompany": "JP Morgan",
+      "currentRole": "VP Investment Banking",
+      "industry": "Finance",
+      "experience": 9,
+      "isOpenToMentor": true,
+      "verificationStatus": "VERIFIED"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": "Alumni Reunion 2025 — Silver Jubilee Batch",
+      "description": "Reconnect with the 2000 batch at our grand Silver Jubilee reunion. Networking dinner, campus tour, and keynote by our distinguished alumni.",
+      "type": "REUNION",
+      "date": "2025-03-15",
+      "endDate": "2025-03-17",
+      "location": "IIT Bombay Campus, Powai",
+      "isOnline": false,
+      "coverImage": "reunion",
+      "maxAttendees": 500,
+      "rsvpCount": 342,
+      "institutionId": "inst1",
+      "createdBy": "admin1",
+      "createdAt": "2025-01-10"
+    },
+    {
+      "id": "e2",
+      "title": "Tech Career Summit: From Campus to Silicon Valley",
+      "description": "Panel discussion with top tech leaders sharing their journey from IIT Bombay to global tech companies. Q&A session included.",
+      "type": "WEBINAR",
+      "date": "2025-02-20",
+      "isOnline": true,
+      "meetingLink": "https://meet.google.com/alumni-nexus",
+      "coverImage": "webinar",
+      "maxAttendees": 1000,
+      "rsvpCount": 789,
+      "institutionId": "inst1",
+      "createdBy": "u1",
+      "createdAt": "2025-01-20"
+    },
+    {
+      "id": "e3",
+      "title": "Startup Ecosystem Workshop: Fundraising 101",
+      "description": "Learn from founders who've raised Series A and beyond. Pitch deck teardowns, term sheet negotiations, and investor Q&A.",
+      "type": "WORKSHOP",
+      "date": "2025-02-28",
+      "isOnline": true,
+      "meetingLink": "https://zoom.us/alumni-startup",
+      "coverImage": "workshop",
+      "maxAttendees": 200,
+      "rsvpCount": 156,
+      "institutionId": "inst1",
+      "createdBy": "u5",
+      "createdAt": "2025-01-25"
+    },
+    {
+      "id": "e4",
+      "title": "AI & ML Networking Mixer — Bangalore Chapter",
+      "description": "Informal networking event for AI/ML professionals from IIT Bombay. Meet, share ideas, and build connections in the AI community.",
+      "type": "NETWORKING",
+      "date": "2025-03-05",
+      "location": "91springboard, Koramangala, Bangalore",
+      "isOnline": false,
+      "coverImage": "networking",
+      "maxAttendees": 100,
+      "rsvpCount": 87,
+      "institutionId": "inst1",
+      "createdBy": "u1",
+      "createdAt": "2025-02-01"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j1",
+      "title": "Senior Software Engineer — Distributed Systems",
+      "company": "Google",
+      "description": "Join our infrastructure team working on Google's global distributed systems. Impact billions of users daily.",
+      "type": "FULLTIME",
+      "location": "Bangalore",
+      "isRemote": false,
+      "salary": "₹45-80 LPA",
+      "skills": [
+        "Go",
+        "Kubernetes",
+        "Distributed Systems",
+        "C++",
+        "PostgreSQL"
+      ],
+      "applyLink": "https://careers.google.com",
+      "postedBy": {
+        "id": "a1",
+        "userId": "u1",
+        "user": {
+          "id": "u1",
+          "email": "priya.sharma@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": true,
+          "profile": {
+            "id": "p1",
+            "userId": "u1",
+            "firstName": "Priya",
+            "lastName": "Sharma",
+            "bio": "Senior Software Engineer at Google. Passionate about distributed systems and open-source. IIT Bombay CS '19.",
+            "city": "Bangalore",
+            "country": "India",
+            "linkedinUrl": "#",
+            "githubUrl": "#",
+            "skills": [
+              "React",
+              "Go",
+              "Kubernetes",
+              "PostgreSQL",
+              "TypeScript"
+            ],
+            "interests": [
+              "AI/ML",
+              "Open Source",
+              "Startups"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2024-01-15"
+        },
+        "graduationYear": 2019,
+        "degree": "B.Tech",
+        "branch": "Computer Science",
+        "institution": "IIT Bombay",
+        "currentCompany": "Google",
+        "currentRole": "Senior SWE",
+        "industry": "Technology",
+        "experience": 5,
+        "isOpenToMentor": true,
+        "verificationStatus": "VERIFIED"
+      },
+      "createdAt": "2025-02-01",
+      "applicationCount": 23
+    },
+    {
+      "id": "j2",
+      "title": "Product Intern — Fintech Platform",
+      "company": "FinFlow",
+      "description": "6-month internship opportunity to work directly with the founders on product strategy, user research, and growth.",
+      "type": "INTERNSHIP",
+      "location": "Mumbai",
+      "isRemote": true,
+      "salary": "₹60K/month",
+      "skills": [
+        "Product Management",
+        "SQL",
+        "Data Analysis",
+        "Figma"
+      ],
+      "postedBy": {
+        "id": "a2",
+        "userId": "u2",
+        "user": {
+          "id": "u2",
+          "email": "arjun.mehta@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": true,
+          "profile": {
+            "id": "p2",
+            "userId": "u2",
+            "firstName": "Arjun",
+            "lastName": "Mehta",
+            "bio": "Co-founder & CTO at FinFlow. Ex-Goldman Sachs. Building the future of financial infrastructure.",
+            "city": "Mumbai",
+            "country": "India",
+            "linkedinUrl": "#",
+            "skills": [
+              "Python",
+              "AWS",
+              "Fintech",
+              "Machine Learning",
+              "System Design"
+            ],
+            "interests": [
+              "Fintech",
+              "Startups",
+              "Investing"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2023-08-20"
+        },
+        "graduationYear": 2017,
+        "degree": "B.Tech",
+        "branch": "Electrical Engineering",
+        "institution": "IIT Bombay",
+        "currentCompany": "FinFlow",
+        "currentRole": "Co-founder & CTO",
+        "industry": "Fintech",
+        "experience": 7,
+        "isOpenToMentor": true,
+        "verificationStatus": "VERIFIED"
+      },
+      "createdAt": "2025-02-05",
+      "applicationCount": 45
+    },
+    {
+      "id": "j3",
+      "title": "ML Research Engineer",
+      "company": "DeepMind",
+      "description": "Research engineering role focused on scaling large language models and developing novel training techniques.",
+      "type": "FULLTIME",
+      "location": "London",
+      "isRemote": false,
+      "salary": "£120K-180K",
+      "skills": [
+        "PyTorch",
+        "Deep Learning",
+        "Python",
+        "CUDA",
+        "Research"
+      ],
+      "applyLink": "https://deepmind.com/careers",
+      "postedBy": {
+        "id": "a4",
+        "userId": "u4",
+        "user": {
+          "id": "u4",
+          "email": "rahul.gupta@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": false,
+          "profile": {
+            "id": "p4",
+            "userId": "u4",
+            "firstName": "Rahul",
+            "lastName": "Gupta",
+            "bio": "ML Research Scientist at DeepMind. Working on large-scale language models and reasoning.",
+            "city": "London",
+            "country": "UK",
+            "linkedinUrl": "#",
+            "skills": [
+              "Deep Learning",
+              "PyTorch",
+              "LLMs",
+              "Research",
+              "Mathematics"
+            ],
+            "interests": [
+              "AI Research",
+              "NLP",
+              "Reinforcement Learning"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2024-02-01"
+        },
+        "graduationYear": 2018,
+        "degree": "B.Tech",
+        "branch": "Computer Science",
+        "institution": "IIT Bombay",
+        "currentCompany": "DeepMind",
+        "currentRole": "Research Scientist",
+        "industry": "AI Research",
+        "experience": 6,
+        "isOpenToMentor": false,
+        "verificationStatus": "PENDING"
+      },
+      "createdAt": "2025-01-28",
+      "applicationCount": 12
+    },
+    {
+      "id": "j4",
+      "title": "Investment Banking Analyst",
+      "company": "JP Morgan",
+      "description": "Join our Tech M&A team in New York. Work on landmark deals shaping the global technology landscape.",
+      "type": "FULLTIME",
+      "location": "New York",
+      "isRemote": false,
+      "salary": "$120K + bonus",
+      "skills": [
+        "Financial Modeling",
+        "Valuation",
+        "Excel",
+        "PowerPoint",
+        "Finance"
+      ],
+      "postedBy": {
+        "id": "a6",
+        "userId": "u6",
+        "user": {
+          "id": "u6",
+          "email": "vikram.singh@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": true,
+          "profile": {
+            "id": "p6",
+            "userId": "u6",
+            "firstName": "Vikram",
+            "lastName": "Singh",
+            "bio": "Senior Investment Banker at JP Morgan. Specializing in tech M&A and IPOs.",
+            "city": "New York",
+            "country": "USA",
+            "linkedinUrl": "#",
+            "skills": [
+              "Finance",
+              "M&A",
+              "Valuation",
+              "Excel",
+              "Pitching"
+            ],
+            "interests": [
+              "Finance",
+              "Markets",
+              "Startups"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2023-09-15"
+        },
+        "graduationYear": 2015,
+        "degree": "B.Tech",
+        "branch": "Civil Engineering",
+        "institution": "IIT Bombay",
+        "currentCompany": "JP Morgan",
+        "currentRole": "VP Investment Banking",
+        "industry": "Finance",
+        "experience": 9,
+        "isOpenToMentor": true,
+        "verificationStatus": "VERIFIED"
+      },
+      "createdAt": "2025-01-30",
+      "applicationCount": 31
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s1",
+      "mentor": {
+        "id": "a1",
+        "userId": "u1",
+        "user": {
+          "id": "u1",
+          "email": "priya.sharma@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": true,
+          "profile": {
+            "id": "p1",
+            "userId": "u1",
+            "firstName": "Priya",
+            "lastName": "Sharma",
+            "bio": "Senior Software Engineer at Google. Passionate about distributed systems and open-source. IIT Bombay CS '19.",
+            "city": "Bangalore",
+            "country": "India",
+            "linkedinUrl": "#",
+            "githubUrl": "#",
+            "skills": [
+              "React",
+              "Go",
+              "Kubernetes",
+              "PostgreSQL",
+              "TypeScript"
+            ],
+            "interests": [
+              "AI/ML",
+              "Open Source",
+              "Startups"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2024-01-15"
+        },
+        "graduationYear": 2019,
+        "degree": "B.Tech",
+        "branch": "Computer Science",
+        "institution": "IIT Bombay",
+        "currentCompany": "Google",
+        "currentRole": "Senior SWE",
+        "industry": "Technology",
+        "experience": 5,
+        "isOpenToMentor": true,
+        "verificationStatus": "VERIFIED"
+      },
+      "mentee": {
+        "id": "st1",
+        "email": "student1@iitb.ac.in",
+        "role": "STUDENT",
+        "isVerified": true,
+        "profile": {
+          "id": "sp1",
+          "userId": "st1",
+          "firstName": "Aditya",
+          "lastName": "Kumar",
+          "bio": "3rd year CS student, passionate about distributed systems",
+          "skills": [
+            "Python",
+            "C++",
+            "React"
+          ],
+          "interests": [
+            "Distributed Systems",
+            "Cloud"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2024-08-01"
+      },
+      "status": "ACCEPTED",
+      "scheduledAt": "2025-02-20T10:00:00",
+      "duration": 60,
+      "meetingLink": "https://meet.google.com/abc-def-ghi",
+      "topic": "Career roadmap from campus to FAANG",
+      "type": "VIDEO",
+      "createdAt": "2025-02-15"
+    },
+    {
+      "id": "s2",
+      "mentor": {
+        "id": "a3",
+        "userId": "u3",
+        "user": {
+          "id": "u3",
+          "email": "sneha.patel@alumninexus.io",
+          "role": "ALUMNI",
+          "isVerified": true,
+          "profile": {
+            "id": "p3",
+            "userId": "u3",
+            "firstName": "Sneha",
+            "lastName": "Patel",
+            "bio": "Product Manager at Microsoft. Prev: Razorpay, Paytm. Love building products that users adore.",
+            "city": "Hyderabad",
+            "country": "India",
+            "linkedinUrl": "#",
+            "skills": [
+              "Product Management",
+              "Data Analysis",
+              "User Research",
+              "A/B Testing",
+              "Roadmapping"
+            ],
+            "interests": [
+              "Product",
+              "Design Thinking",
+              "SaaS"
+            ],
+            "isProfilePublic": true
+          },
+          "createdAt": "2023-05-10"
+        },
+        "graduationYear": 2020,
+        "degree": "B.Tech",
+        "branch": "Information Technology",
+        "institution": "IIT Bombay",
+        "currentCompany": "Microsoft",
+        "currentRole": "Senior PM",
+        "industry": "Technology",
+        "experience": 4,
+        "isOpenToMentor": true,
+        "verificationStatus": "VERIFIED"
+      },
+      "mentee": {
+        "id": "st2",
+        "email": "student2@iitb.ac.in",
+        "role": "STUDENT",
+        "isVerified": true,
+        "profile": {
+          "id": "sp2",
+          "userId": "st2",
+          "firstName": "Riya",
+          "lastName": "Singh",
+          "bio": "4th year IT student, interested in Product Management",
+          "skills": [
+            "Excel",
+            "SQL",
+            "Figma"
+          ],
+          "interests": [
+            "Product",
+            "UX"
+          ],
+          "isProfilePublic": true
+        },
+        "createdAt": "2024-07-15"
+      },
+      "status": "PENDING",
+      "topic": "Breaking into Product Management from engineering",
+      "type": "VIDEO",
+      "createdAt": "2025-02-18"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "roomId": "r1",
+      "senderId": "u1",
+      "senderName": "Priya Sharma",
+      "content": "Hey everyone! Just saw the job posting for Google — sharing it here for interested folks 🎉",
+      "type": "TEXT",
+      "isDeleted": false,
+      "createdAt": "2026-05-09T09:01:15.310Z"
+    },
+    {
+      "id": "m2",
+      "roomId": "r1",
+      "senderId": "u2",
+      "senderName": "Arjun Mehta",
+      "content": "FinFlow is also hiring! Check out the job board. We're building something really exciting in fintech 🚀",
+      "type": "TEXT",
+      "isDeleted": false,
+      "createdAt": "2026-05-09T09:31:15.310Z"
+    },
+    {
+      "id": "m3",
+      "roomId": "r1",
+      "senderId": "u5",
+      "senderName": "Kavya Nair",
+      "content": "Amazing reunion event coming up! Hope to see you all at campus 🎓",
+      "type": "TEXT",
+      "isDeleted": false,
+      "createdAt": "2026-05-09T09:46:15.310Z"
+    },
+    {
+      "id": "m4",
+      "roomId": "r1",
+      "senderId": "u1",
+      "senderName": "Priya Sharma",
+      "content": "Can't wait! Been too long since we walked through the campus together 😊",
+      "type": "TEXT",
+      "isDeleted": false,
+      "createdAt": "2026-05-09T09:51:15.310Z"
+    },
+    {
+      "id": "m5",
+      "roomId": "r1",
+      "senderId": "u6",
+      "senderName": "Vikram Singh",
+      "content": "Flying in from NY for the reunion. Booked tickets already! 🛫",
+      "type": "TEXT",
+      "isDeleted": false,
+      "createdAt": "2026-05-09T09:56:15.310Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "type": "MENTORING",
+      "title": "New Mentoring Request",
+      "body": "Aditya Kumar wants to connect with you for career guidance",
+      "isRead": false,
+      "createdAt": "2026-05-09T09:31:15.310Z"
+    },
+    {
+      "id": "n2",
+      "type": "EVENT",
+      "title": "Event Reminder",
+      "body": "Tech Career Summit starts in 24 hours. You're registered!",
+      "isRead": false,
+      "createdAt": "2026-05-09T09:01:15.310Z"
+    },
+    {
+      "id": "n3",
+      "type": "JOB",
+      "title": "New Job Match",
+      "body": "3 new jobs match your profile — Google, Amazon, and Microsoft",
+      "isRead": true,
+      "createdAt": "2026-05-09T08:01:15.310Z"
+    },
+    {
+      "id": "n4",
+      "type": "MESSAGE",
+      "title": "New Message",
+      "body": "Arjun Mehta sent you a direct message",
+      "isRead": true,
+      "createdAt": "2026-05-08T10:01:15.310Z"
+    }
+  ],
+  "fundraisers": [
+    {
+      "id": "f1",
+      "title": "Scholarship Fund — Meritorious Students 2025",
+      "description": "Help fund 10 full scholarships for meritorious students from underprivileged backgrounds. Every rupee makes a difference.",
+      "targetAmount": 5000000,
+      "raisedAmount": 3750000,
+      "deadline": "2025-04-30",
+      "status": "ACTIVE",
+      "donorCount": 142,
+      "createdAt": "2025-01-01"
+    },
+    {
+      "id": "f2",
+      "title": "Research Lab Modernization",
+      "description": "Upgrade our computer science research labs with state-of-the-art GPU clusters and high-performance computing equipment.",
+      "targetAmount": 10000000,
+      "raisedAmount": 6200000,
+      "deadline": "2025-06-30",
+      "status": "ACTIVE",
+      "donorCount": 89,
+      "createdAt": "2024-12-01"
+    },
+    {
+      "id": "f3",
+      "title": "Sports Complex Renovation",
+      "description": "Renovate the iconic sports complex with Olympic-standard facilities. Support student athletes in achieving their dreams.",
+      "targetAmount": 3000000,
+      "raisedAmount": 3000000,
+      "deadline": "2025-01-31",
+      "status": "COMPLETED",
+      "donorCount": 210,
+      "createdAt": "2024-10-01"
+    }
+  ],
+  "kpi": {
+    "totalAlumni": 6,
+    "verifiedAlumni": 5,
+    "activeUsers": 3421,
+    "newRegistrations": 50,
+    "totalEvents": 4,
+    "activeJobs": 4,
+    "mentoringSessions": 2,
+    "fundraisingTotal": 28500000
+  },
+  "engagement": [
+    {
+      "date": "Jan",
+      "value": 2800
+    },
+    {
+      "date": "Feb",
+      "value": 3200
+    },
+    {
+      "date": "Mar",
+      "value": 2900
+    },
+    {
+      "date": "Apr",
+      "value": 4100
+    },
+    {
+      "date": "May",
+      "value": 3800
+    },
+    {
+      "date": "Jun",
+      "value": 4500
+    },
+    {
+      "date": "Jul",
+      "value": 5200
+    },
+    {
+      "date": "Aug",
+      "value": 4900
+    },
+    {
+      "date": "Sep",
+      "value": 5800
+    },
+    {
+      "date": "Oct",
+      "value": 6100
+    },
+    {
+      "date": "Nov",
+      "value": 5900
+    },
+    {
+      "date": "Dec",
+      "value": 6800
+    }
+  ],
+  "alumniGrowth": [
+    {
+      "date": "2019",
+      "value": 1200
+    },
+    {
+      "date": "2020",
+      "value": 2100
+    },
+    {
+      "date": "2021",
+      "value": 3800
+    },
+    {
+      "date": "2022",
+      "value": 6200
+    },
+    {
+      "date": "2023",
+      "value": 9400
+    },
+    {
+      "date": "2024",
+      "value": 12847
+    }
+  ],
+  "industryData": [
+    {
+      "name": "Technology",
+      "value": 42,
+      "color": "#00D4C8"
+    },
+    {
+      "name": "Finance",
+      "value": 18,
+      "color": "#F5A623"
+    },
+    {
+      "name": "Healthcare",
+      "value": 12,
+      "color": "#22C55E"
+    },
+    {
+      "name": "Manufacturing",
+      "value": 8,
+      "color": "#7C3AED"
+    },
+    {
+      "name": "Consulting",
+      "value": 10,
+      "color": "#3B82F6"
+    },
+    {
+      "name": "Others",
+      "value": 10,
+      "color": "#6B7280"
+    }
+  ],
+  "students": [
+    {
+      "id": "st-030",
+      "name": "Siddharth Khan",
+      "email": "siddharth.khan30@iitb.ac.in",
+      "rollNumber": "23DS030",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 9.6,
+      "skills": [
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD",
+        "Robotics"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 5,
+      "internships": 1,
+      "certifications": 4,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 1,
+      "attendance": 86,
+      "location": "Chennai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 1,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-050",
+      "name": "Kiara Khan",
+      "email": "kiara.khan50@iitb.ac.in",
+      "rollNumber": "23IT050",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 9.5,
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 5,
+      "internships": 1,
+      "certifications": 4,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 1,
+      "attendance": 85,
+      "location": "Bangalore",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 2,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-039",
+      "name": "Dhruv Mishra",
+      "email": "dhruv.mishra39@iitb.ac.in",
+      "rollNumber": "23EE039",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 9.4,
+      "skills": [
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 4,
+      "internships": 2,
+      "certifications": 3,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 2,
+      "attendance": 95,
+      "location": "Kolkata",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 3,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-008",
+      "name": "Isha Rao",
+      "email": "isha.rao8@iitb.ac.in",
+      "rollNumber": "23IT008",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 9.4,
+      "skills": [
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 3,
+      "internships": 3,
+      "certifications": 2,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 3,
+      "attendance": 85,
+      "location": "Ahmedabad",
+      "documentName": "seed-profile-8.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 4,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-028",
+      "name": "Manav Rao",
+      "email": "manav.rao28@iitb.ac.in",
+      "rollNumber": "23ME028",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 9.3,
+      "skills": [
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 3,
+      "internships": 3,
+      "certifications": 2,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 3,
+      "attendance": 84,
+      "location": "Hyderabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 5,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-048",
+      "name": "Rhea Rao",
+      "email": "rhea.rao48@iitb.ac.in",
+      "rollNumber": "23DS048",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 9.2,
+      "skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 3,
+      "internships": 3,
+      "certifications": 2,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 3,
+      "attendance": 83,
+      "location": "Ahmedabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 6,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-015",
+      "name": "Aditya Chopra",
+      "email": "aditya.chopra15@iitb.ac.in",
+      "rollNumber": "23EE015",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 8.9,
+      "skills": [
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD",
+        "Robotics"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 5,
+      "internships": 2,
+      "certifications": 4,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 2,
+      "attendance": 92,
+      "location": "Kolkata",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 7,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-004",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer4@iitb.ac.in",
+      "rollNumber": "23ME004",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 8.8,
+      "skills": [
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 4,
+      "internships": 3,
+      "certifications": 3,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 3,
+      "attendance": 81,
+      "location": "Hyderabad",
+      "documentName": "seed-profile-4.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 8,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-035",
+      "name": "Shreya Chopra",
+      "email": "shreya.chopra35@iitb.ac.in",
+      "rollNumber": "23CE035",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 8.8,
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 5,
+      "internships": 2,
+      "certifications": 4,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 2,
+      "attendance": 91,
+      "location": "Pune",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 9,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-024",
+      "name": "Om Iyer",
+      "email": "om.iyer24@iitb.ac.in",
+      "rollNumber": "23DS024",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 8.7,
+      "skills": [
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 4,
+      "internships": 3,
+      "certifications": 3,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 3,
+      "attendance": 80,
+      "location": "Ahmedabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 10,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-044",
+      "name": "Avni Iyer",
+      "email": "avni.iyer44@iitb.ac.in",
+      "rollNumber": "23IT044",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 8.6,
+      "skills": [
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 4,
+      "internships": 3,
+      "certifications": 3,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 3,
+      "attendance": 79,
+      "location": "Hyderabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 11,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-020",
+      "name": "Priya Roy",
+      "email": "priya.roy20@iitb.ac.in",
+      "rollNumber": "23IT020",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 8.1,
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 5,
+      "internships": 3,
+      "certifications": 4,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 3,
+      "attendance": 97,
+      "location": "Hyderabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 12,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-040",
+      "name": "Saanvi Roy",
+      "email": "saanvi.roy40@iitb.ac.in",
+      "rollNumber": "23ME040",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 8,
+      "skills": [
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 5,
+      "internships": 3,
+      "certifications": 4,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 3,
+      "attendance": 96,
+      "location": "Ahmedabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 100,
+      "rank": 13,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-010",
+      "name": "Naina Khan",
+      "email": "naina.khan10@iitb.ac.in",
+      "rollNumber": "23ME010",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 9.7,
+      "skills": [
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 5,
+      "internships": 1,
+      "certifications": 4,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 1,
+      "attendance": 87,
+      "location": "Bangalore",
+      "documentName": "seed-profile-10.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 99,
+      "rank": 14,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-019",
+      "name": "Yash Mishra",
+      "email": "yash.mishra19@iitb.ac.in",
+      "rollNumber": "23CS019",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 9.5,
+      "skills": [
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 4,
+      "internships": 2,
+      "certifications": 3,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 2,
+      "attendance": 96,
+      "location": "Pune",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 99,
+      "rank": 15,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-012",
+      "name": "Tara Reddy",
+      "email": "tara.reddy12@iitb.ac.in",
+      "rollNumber": "23DS012",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 6.9,
+      "skills": [
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 2,
+      "internships": 3,
+      "certifications": 1,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 3,
+      "attendance": 89,
+      "location": "Hyderabad",
+      "documentName": "seed-profile-12.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 97,
+      "rank": 16,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-036",
+      "name": "Aryan Jain",
+      "email": "aryan.jain36@iitb.ac.in",
+      "rollNumber": "23DS036",
+      "degree": "M.Tech",
+      "branch": "Data Science",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 7.4,
+      "skills": [
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 1,
+      "internships": 3,
+      "certifications": 0,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 3,
+      "attendance": 92,
+      "location": "Hyderabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 96,
+      "rank": 17,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-018",
+      "name": "Kavya Verma",
+      "email": "kavya.verma18@iitb.ac.in",
+      "rollNumber": "23DS018",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 7.8,
+      "skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 3,
+      "internships": 1,
+      "certifications": 2,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 1,
+      "attendance": 95,
+      "location": "Bangalore",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 93,
+      "rank": 18,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-003",
+      "name": "Kabir Singh",
+      "email": "kabir.singh3@iitb.ac.in",
+      "rollNumber": "23EE003",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 7.1,
+      "skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 3,
+      "internships": 2,
+      "certifications": 2,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 2,
+      "attendance": 80,
+      "location": "Pune",
+      "documentName": "seed-profile-3.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 92,
+      "rank": 19,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-023",
+      "name": "Simran Singh",
+      "email": "simran.singh23@iitb.ac.in",
+      "rollNumber": "23CE023",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 7,
+      "skills": [
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 3,
+      "internships": 2,
+      "certifications": 2,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 2,
+      "attendance": 79,
+      "location": "Kolkata",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 90,
+      "rank": 20,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-042",
+      "name": "Myra Patel",
+      "email": "myra.patel42@iitb.ac.in",
+      "rollNumber": "23DS042",
+      "degree": "B.Tech",
+      "branch": "Data Science",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 8.3,
+      "skills": [
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 2,
+      "internships": 1,
+      "certifications": 1,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 1,
+      "attendance": 98,
+      "location": "Bangalore",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 89,
+      "rank": 21,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-047",
+      "name": "Ved Mehta",
+      "email": "ved.mehta47@iitb.ac.in",
+      "rollNumber": "23CE047",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 7.5,
+      "skills": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 2,
+      "internships": 2,
+      "certifications": 1,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 2,
+      "attendance": 82,
+      "location": "Kolkata",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 89,
+      "rank": 22,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-032",
+      "name": "Varun Reddy",
+      "email": "varun.reddy32@iitb.ac.in",
+      "rollNumber": "23IT032",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 6.8,
+      "skills": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 2,
+      "internships": 3,
+      "certifications": 1,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 3,
+      "attendance": 88,
+      "location": "Ahmedabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 89,
+      "rank": 23,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-027",
+      "name": "Lavanya Mehta",
+      "email": "lavanya.mehta27@iitb.ac.in",
+      "rollNumber": "23EE027",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 7.6,
+      "skills": [
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 2,
+      "internships": 2,
+      "certifications": 1,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 2,
+      "attendance": 83,
+      "location": "Pune",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 88,
+      "rank": 24,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-005",
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta5@iitb.ac.in",
+      "rollNumber": "23CE005",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 7.4,
+      "skills": [
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 5,
+      "internships": 0,
+      "certifications": 4,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 0,
+      "attendance": 82,
+      "location": "Delhi",
+      "documentName": "seed-profile-5.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 88,
+      "rank": 25,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-006",
+      "name": "Meera Nair",
+      "email": "meera.nair6@iitb.ac.in",
+      "rollNumber": "23DS006",
+      "degree": "M.Tech",
+      "branch": "Data Science",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 9.1,
+      "skills": [
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 1,
+      "internships": 1,
+      "certifications": 0,
+      "publications": 2,
+      "hackathons": 5,
+      "leadershipRoles": 1,
+      "attendance": 83,
+      "location": "Chennai",
+      "documentName": "seed-profile-6.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 87,
+      "rank": 26,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-045",
+      "name": "Shaurya Gupta",
+      "email": "shaurya.gupta45@iitb.ac.in",
+      "rollNumber": "23EE045",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 7.2,
+      "skills": [
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD",
+        "Robotics"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 5,
+      "internships": 0,
+      "certifications": 4,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 0,
+      "attendance": 80,
+      "location": "Delhi",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 87,
+      "rank": 27,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-011",
+      "name": "Dev Bose",
+      "email": "dev.bose11@iitb.ac.in",
+      "rollNumber": "23CE011",
+      "degree": "M.Tech",
+      "branch": "Civil Engineering",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 8.3,
+      "skills": [
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 1,
+      "internships": 2,
+      "certifications": 0,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 2,
+      "attendance": 88,
+      "location": "Pune",
+      "documentName": "seed-profile-11.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 86,
+      "rank": 28,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-016",
+      "name": "Sana Jain",
+      "email": "sana.jain16@iitb.ac.in",
+      "rollNumber": "23ME016",
+      "degree": "M.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 4,
+      "graduationYear": 2029,
+      "gpa": 7.5,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 1,
+      "internships": 3,
+      "certifications": 0,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 3,
+      "attendance": 93,
+      "location": "Ahmedabad",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 86,
+      "rank": 29,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-014",
+      "name": "Riya Menon",
+      "email": "riya.menon14@iitb.ac.in",
+      "rollNumber": "23IT014",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 7.2,
+      "skills": [
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 4,
+      "internships": 1,
+      "certifications": 3,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 1,
+      "attendance": 91,
+      "location": "Chennai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 86,
+      "rank": 30,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-034",
+      "name": "Nikhil Menon",
+      "email": "nikhil.menon34@iitb.ac.in",
+      "rollNumber": "23ME034",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 7.1,
+      "skills": [
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 4,
+      "internships": 1,
+      "certifications": 3,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 1,
+      "attendance": 90,
+      "location": "Bangalore",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 86,
+      "rank": 31,
+      "status": "SHORTLISTED",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-029",
+      "name": "Tanvi Das",
+      "email": "tanvi.das29@iitb.ac.in",
+      "rollNumber": "23CE029",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 7.9,
+      "skills": [
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research",
+        "CAD"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 4,
+      "internships": 0,
+      "certifications": 3,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 0,
+      "attendance": 85,
+      "location": "Delhi",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 85,
+      "rank": 32,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-009",
+      "name": "Arjun Das",
+      "email": "arjun.das9@iitb.ac.in",
+      "rollNumber": "23EE009",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 8,
+      "skills": [
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 4,
+      "internships": 0,
+      "certifications": 3,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 0,
+      "attendance": 86,
+      "location": "Mumbai",
+      "documentName": "seed-profile-9.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 84,
+      "rank": 33,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-033",
+      "name": "Mira Kapoor",
+      "email": "mira.kapoor33@iitb.ac.in",
+      "rollNumber": "23EE033",
+      "degree": "B.Tech",
+      "branch": "Electrical Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 8.5,
+      "skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 3,
+      "internships": 0,
+      "certifications": 2,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 0,
+      "attendance": 89,
+      "location": "Mumbai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 83,
+      "rank": 34,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-038",
+      "name": "Kritika Verma",
+      "email": "kritika.verma38@iitb.ac.in",
+      "rollNumber": "23IT038",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 7.7,
+      "skills": [
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++",
+        "Product Management"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 3,
+      "internships": 1,
+      "certifications": 2,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 1,
+      "attendance": 94,
+      "location": "Chennai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 82,
+      "rank": 35,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-043",
+      "name": "Rudra Singh",
+      "email": "rudra.singh43@iitb.ac.in",
+      "rollNumber": "23CS043",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 6.9,
+      "skills": [
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 3,
+      "internships": 2,
+      "certifications": 2,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 2,
+      "attendance": 78,
+      "location": "Pune",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 82,
+      "rank": 36,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-017",
+      "name": "Neel Kulkarni",
+      "email": "neel.kulkarni17@iitb.ac.in",
+      "rollNumber": "23CE017",
+      "degree": "B.Tech",
+      "branch": "Civil Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 9.2,
+      "skills": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 2,
+      "internships": 0,
+      "certifications": 1,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 0,
+      "attendance": 94,
+      "location": "Mumbai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 81,
+      "rank": 37,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-002",
+      "name": "Diya Patel",
+      "email": "diya.patel2@iitb.ac.in",
+      "rollNumber": "23IT002",
+      "degree": "B.Tech",
+      "branch": "Information Technology",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 8.5,
+      "skills": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL",
+        "Machine Learning"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 2,
+      "internships": 1,
+      "certifications": 1,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 1,
+      "attendance": 79,
+      "location": "Bangalore",
+      "documentName": "seed-profile-2.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 80,
+      "rank": 38,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-021",
+      "name": "Aditi Sharma",
+      "email": "aditi.sharma21@iitb.ac.in",
+      "rollNumber": "23EE021",
+      "degree": "M.Tech",
+      "branch": "Electrical Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 9.8,
+      "skills": [
+        "Machine Learning",
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 1,
+      "internships": 0,
+      "certifications": 0,
+      "publications": 2,
+      "hackathons": 2,
+      "leadershipRoles": 0,
+      "attendance": 98,
+      "location": "Delhi",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 79,
+      "rank": 39,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-007",
+      "name": "Vivaan Mehta",
+      "email": "vivaan.mehta7@iitb.ac.in",
+      "rollNumber": "23CS007",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 7.7,
+      "skills": [
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 2,
+      "internships": 2,
+      "certifications": 1,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 2,
+      "attendance": 84,
+      "location": "Kolkata",
+      "documentName": "seed-profile-7.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 79,
+      "rank": 40,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-022",
+      "name": "Rahul Patel",
+      "email": "rahul.patel22@iitb.ac.in",
+      "rollNumber": "23ME022",
+      "degree": "B.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 8.4,
+      "skills": [
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 2,
+      "internships": 1,
+      "certifications": 1,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 1,
+      "attendance": 78,
+      "location": "Chennai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 78,
+      "rank": 41,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-041",
+      "name": "Parth Sharma",
+      "email": "parth.sharma41@iitb.ac.in",
+      "rollNumber": "23CE041",
+      "degree": "M.Tech",
+      "branch": "Civil Engineering",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 9.7,
+      "skills": [
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 1,
+      "internships": 0,
+      "certifications": 0,
+      "publications": 1,
+      "hackathons": 4,
+      "leadershipRoles": 0,
+      "attendance": 97,
+      "location": "Mumbai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 77,
+      "rank": 42,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-025",
+      "name": "Pooja Gupta",
+      "email": "pooja.gupta25@iitb.ac.in",
+      "rollNumber": "23CS025",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 7.3,
+      "skills": [
+        "Node.js",
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 5,
+      "internships": 0,
+      "certifications": 4,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 0,
+      "attendance": 81,
+      "location": "Mumbai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 77,
+      "rank": 43,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-026",
+      "name": "Harsh Nair",
+      "email": "harsh.nair26@iitb.ac.in",
+      "rollNumber": "23IT026",
+      "degree": "M.Tech",
+      "branch": "Information Technology",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 9,
+      "skills": [
+        "C++",
+        "Product Management",
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 1,
+      "internships": 1,
+      "certifications": 0,
+      "publications": 1,
+      "hackathons": 1,
+      "leadershipRoles": 1,
+      "attendance": 82,
+      "location": "Bangalore",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 76,
+      "rank": 44,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-046",
+      "name": "Anika Nair",
+      "email": "anika.nair46@iitb.ac.in",
+      "rollNumber": "23ME046",
+      "degree": "M.Tech",
+      "branch": "Mechanical Engineering",
+      "year": 2,
+      "graduationYear": 2027,
+      "gpa": 8.9,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Startups"
+      ],
+      "projects": 1,
+      "internships": 1,
+      "certifications": 0,
+      "publications": 0,
+      "hackathons": 3,
+      "leadershipRoles": 1,
+      "attendance": 81,
+      "location": "Chennai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 76,
+      "rank": 45,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-031",
+      "name": "Aisha Bose",
+      "email": "aisha.bose31@iitb.ac.in",
+      "rollNumber": "23CS031",
+      "degree": "M.Tech",
+      "branch": "Computer Science",
+      "year": 3,
+      "graduationYear": 2028,
+      "gpa": 8.2,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 1,
+      "internships": 2,
+      "certifications": 0,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 2,
+      "attendance": 87,
+      "location": "Kolkata",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 76,
+      "rank": 46,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-049",
+      "name": "Viraj Das",
+      "email": "viraj.das49@iitb.ac.in",
+      "rollNumber": "23CS049",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 7.8,
+      "skills": [
+        "Java",
+        "SQL",
+        "Machine Learning",
+        "Data Analysis",
+        "Figma"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 4,
+      "internships": 0,
+      "certifications": 3,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 0,
+      "attendance": 84,
+      "location": "Mumbai",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 76,
+      "rank": 47,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-013",
+      "name": "Kunal Kapoor",
+      "email": "kunal.kapoor13@iitb.ac.in",
+      "rollNumber": "23CS013",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 8.6,
+      "skills": [
+        "Cybersecurity",
+        "Docker",
+        "Public Speaking",
+        "Financial Modeling",
+        "Research"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 3,
+      "internships": 0,
+      "certifications": 2,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 0,
+      "attendance": 90,
+      "location": "Delhi",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 75,
+      "rank": 48,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-037",
+      "name": "Jiya Kulkarni",
+      "email": "jiya.kulkarni37@iitb.ac.in",
+      "rollNumber": "23CS037",
+      "degree": "B.Tech",
+      "branch": "Computer Science",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 9.1,
+      "skills": [
+        "Data Analysis",
+        "Figma",
+        "AWS",
+        "Node.js",
+        "C++"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 2,
+      "internships": 0,
+      "certifications": 1,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 0,
+      "attendance": 93,
+      "location": "Delhi",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 70,
+      "rank": 49,
+      "status": "READY",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    },
+    {
+      "id": "st-001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma1@iitb.ac.in",
+      "rollNumber": "23CS001",
+      "degree": "M.Tech",
+      "branch": "Computer Science",
+      "year": 1,
+      "graduationYear": 2026,
+      "gpa": 6.8,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "interests": [
+        "Mentoring",
+        "Jobs",
+        "Research"
+      ],
+      "projects": 1,
+      "internships": 0,
+      "certifications": 0,
+      "publications": 0,
+      "hackathons": 0,
+      "leadershipRoles": 0,
+      "attendance": 78,
+      "location": "Mumbai",
+      "documentName": "seed-profile-1.txt",
+      "documentSummary": "Seeded academic profile with projects, internships, skills, and achievements.",
+      "createdAt": "2026-05-09T10:01:29.679Z",
+      "score": 55,
+      "rank": 50,
+      "status": "REVIEW",
+      "updatedAt": "2026-05-09T10:01:29.679Z"
+    }
+  ]
+}
